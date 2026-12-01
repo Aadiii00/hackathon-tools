@@ -58,6 +58,7 @@ freebuff
 | **V0.dev** | [v0.dev](https://v0.dev/) | Generate React + Tailwind UI from a prompt |
 | **Lovable** | [lovable.dev](https://lovable.dev/) | Prompt to full web app with Supabase connected |
 | **Google Stitch** | [stitch.withgoogle.com](https://stitch.withgoogle.com/) | Prompt or sketch to UI design + front-end code |
+| **Kite** | [kite.new](https://kite.new/) | Agent-first design canvas: Claude, Cursor or Codex draw real editable UI layers via hosted MCP (free tier) |
 | **shadcn/ui** | [ui.shadcn.com](https://ui.shadcn.com/) | Copy-paste React components that look premium |
 | **Figma + Relume** | [relume.io](https://relume.io/) | AI wireframe and sitemap generator |
 | **Locofy.ai** | [locofy.ai](https://locofy.ai/) | Convert Figma designs to production code |
