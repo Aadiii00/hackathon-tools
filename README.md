@@ -154,6 +154,7 @@ Always deploy early. A live link beats a localhost demo every time.
 | **Cloudflare Pages** | [pages.cloudflare.com](https://pages.cloudflare.com/) | Fast global hosting with generous free tier |
 | **Hugging Face Spaces** | [huggingface.co/spaces](https://huggingface.co/spaces) | Host Gradio / Streamlit / Docker AI apps |
 | **Railway / Render** | [railway.com](https://railway.com/) | Deploy backends and databases |
+| **Creditable Stack Credits** | [creditable.vc](https://creditable.vc/startup-credits-by-stack) | Match your npm or Python dependencies to startup credit programs and check eligibility after the hackathon |
 
 ---
 
