@@ -57,6 +57,7 @@ freebuff
 | ---- | ---- | ------------ |
 | **V0.dev** | [v0.dev](https://v0.dev/) | Generate React + Tailwind UI from a prompt |
 | **Lovable** | [lovable.dev](https://lovable.dev/) | Prompt to full web app with Supabase connected |
+| **Seele AI** | [seeles.ai](https://www.seeles.ai/) | Build a game from a prompt and share a playable browser link |
 | **Google Stitch** | [stitch.withgoogle.com](https://stitch.withgoogle.com/) | Prompt or sketch to UI design + front-end code |
 | **shadcn/ui** | [ui.shadcn.com](https://ui.shadcn.com/) | Copy-paste React components that look premium |
 | **Figma + Relume** | [relume.io](https://relume.io/) | AI wireframe and sitemap generator |
